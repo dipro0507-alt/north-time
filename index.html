@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>NORD TIME — премиум одежда, обувь и аксессуары</title>
+<meta name="description" content="NORD TIME — премиум одежда, обувь и аксессуары с доставкой по всей России.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Chakra+Petch:wght@500;600;700&family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="transition-layer tl-cover" data-transition-layer><span class="tl-logo">NORD<span class="dot">•</span>TIME</span></div>
+
+<nav class="nav">
+  <div class="nav-inner container">
+    <a href="index.html" class="logo">NORD<span class="dot">•</span>TIME</a>
+    <div class="nav-links" id="navLinks">
+      <a href="index.html" class="active">Знакомство</a>
+      <a href="sotrudnikam.html">Сотрудникам</a>
+      <a href="catalog.html">Каталог</a>
+      <a href="cart.html" class="cart-link">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4"><path d="M4 8h16l-1.4 11.2a2 2 0 01-2 1.8H7.4a2 2 0 01-2-1.8L4 8z"/><path d="M8 8V6a4 4 0 018 0v2"/></svg>
+        <span>Корзина</span>
+        <span class="cart-count" data-cart-count>0</span>
+      </a>
+    </div>
+    <button class="nav-toggle" id="navToggle" aria-label="Меню"><span></span><span></span><span></span></button>
+  </div>
+</nav>
+
+<main>
+  <section class="hero">
+    <div class="container">
+      <div>
+        <span class="hero-tag">Новая коллекция сезона</span>
+        <h1>ТВОЙ СТИЛЬ.<br>ТВОЁ <span>ВРЕМЯ</span>.</h1>
+        <p>Премиум одежда, обувь и аксессуары с доставкой по всей России. Технологичный подход к стилю — для тех, кто ценит время.</p>
+        <div class="hero-actions">
+          <a href="catalog.html" class="btn btn-primary">Смотреть каталог</a>
+          <a href="#" class="btn btn-telegram" data-telegram-placeholder>
+            <svg viewBox="0 0 24 24"><path d="M21.94 4.5c.3-1.3-.5-1.9-1.4-1.6L2.7 10.1c-1.3.5-1.3 1.2-.2 1.5l4.5 1.4 1.7 5.3c.2.6.4.8.9.8s.7-.2 1-.5l2.4-2.3 4.7 3.5c.9.6 1.5.3 1.7-.8l3.5-14.5z"/></svg>
+            Написать менеджеру
+          </a>
+        </div>
+        <div class="hero-meta">
+          <div><b>3+</b>категории товаров</div>
+          <div><b>24/7</b>поддержка клиентов</div>
+          <div><b>RU</b>доставка по всей стране</div>
+        </div>
+      </div>
+      <div class="hero-art">
+        <span class="corner tl"></span>
+        <span class="corner br"></span>
+        <div class="glow"></div>
+        <svg viewBox="0 0 24 24" fill="none" stroke="var(--text)" stroke-width="1"><path d="M2 17c0-1.5 1-2 2-2.5S6 13 6.5 11c.4-1.4 1.6-2 3-1.5.6 1 1.8 1.8 3 2 1.8.3 3 1 4 2s3 1.5 5 1.5v2.5c0 .5-.4 1-1 1H3c-.6 0-1-.5-1-1z"/></svg>
+      </div>
+    </div>
+  </section>
+
+  <section class="features">
+    <div class="container">
+      <div class="feature" data-reveal>
+        <div class="feature-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4"><path d="M12 3l7 3v6c0 4.5-3 7.5-7 9-4-1.5-7-4.5-7-9V6l7-3z"/><path d="M9 12l2 2 4-4"/></svg></div>
+        <div>
+          <h3>Качество</h3>
+          <p>Проверенные бренды</p>
+        </div>
+      </div>
+      <div class="feature" data-reveal style="transition-delay:80ms">
+        <div class="feature-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4"><rect x="2" y="7" width="12" height="9" rx="1"/><path d="M14 10h4l3 3v3h-7z"/><circle cx="7" cy="18" r="1.6"/><circle cx="17.5" cy="18" r="1.6"/></svg></div>
+        <div>
+          <h3>Доставка</h3>
+          <p>Быстро и надёжно</p>
+        </div>
+      </div>
+      <div class="feature" data-reveal style="transition-delay:160ms">
+        <div class="feature-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4"><path d="M4 13a8 8 0 0116 0"/><path d="M4 13v4a2 2 0 002 2h1v-6H4z"/><path d="M20 13v4a2 2 0 01-2 2h-1v-6h3z"/></svg></div>
+        <div>
+          <h3>Поддержка</h3>
+          <p>24/7 для клиентов</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="categories">
+    <div class="container">
+      <div class="section-head" data-reveal>
+        <div>
+          <span class="section-tag">Ассортимент</span>
+          <h2>Категории</h2>
+        </div>
+        <a href="catalog.html" class="section-link link-hover">Смотреть все →</a>
+      </div>
+      <div class="cat-grid">
+        <a href="catalog.html?cat=Одежда" class="cat-card" data-reveal>
+          <div class="cat-bg">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.2"><path d="M8 4l4 2 4-2 4 3-2.5 3L16 9v11H8V9l-1.5 1L4 7l4-3z"/></svg>
+          </div>
+          <div class="cat-label">Одежда</div>
+          <div class="cat-count">Куртки, худи, брюки</div>
+        </a>
+        <a href="catalog.html?cat=Обувь" class="cat-card" data-reveal style="transition-delay:100ms">
+          <div class="cat-bg">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.2"><path d="M2 17c0-1.5 1-2 2-2.5S6 13 6.5 11c.4-1.4 1.6-2 3-1.5.6 1 1.8 1.8 3 2 1.8.3 3 1 4 2s3 1.5 5 1.5v2.5c0 .5-.4 1-1 1H3c-.6 0-1-.5-1-1z"/></svg>
+          </div>
+          <div class="cat-label">Обувь</div>
+          <div class="cat-count">Кроссовки, ботинки</div>
+        </a>
+        <a href="catalog.html?cat=Аксессуары" class="cat-card" data-reveal style="transition-delay:200ms">
+          <div class="cat-bg">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.2"><circle cx="12" cy="12" r="6.5"/><path d="M12 9v3l2 1.5"/></svg>
+          </div>
+          <div class="cat-label">Аксессуары</div>
+          <div class="cat-count">Часы, рюкзаки, кепки</div>
+        </a>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="footer">
+  <div class="container">
+    <div class="footer-top">
+      <div class="footer-brand">
+        <a href="index.html" class="logo">NORD<span class="dot">•</span>TIME</a>
+        <p>Премиум одежда, обувь и аксессуары с доставкой по всей России.</p>
+      </div>
+      <div>
+        <h4>Разделы</h4>
+        <ul>
+          <li><a href="index.html">Знакомство</a></li>
+          <li><a href="sotrudnikam.html">Сотрудникам</a></li>
+          <li><a href="catalog.html">Каталог</a></li>
+          <li><a href="cart.html">Корзина</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Категории</h4>
+        <ul>
+          <li><a href="catalog.html?cat=Одежда">Одежда</a></li>
+          <li><a href="catalog.html?cat=Обувь">Обувь</a></li>
+          <li><a href="catalog.html?cat=Аксессуары">Аксессуары</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Контакты</h4>
+        <ul>
+          <li><a href="#" data-telegram-placeholder>Telegram-менеджер</a></li>
+          <li><a href="#" data-telegram-placeholder>Написать в поддержку</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 NORD TIME</span>
+      <span>Сделано в России</span>
+    </div>
+  </div>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>

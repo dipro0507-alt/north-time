@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Каталог — NORD TIME</title>
+<meta name="description" content="Каталог одежды, обуви и аксессуаров NORD TIME.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Chakra+Petch:wght@500;600;700&family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="transition-layer tl-cover" data-transition-layer><span class="tl-logo">NORD<span class="dot">•</span>TIME</span></div>
+
+<nav class="nav">
+  <div class="nav-inner container">
+    <a href="index.html" class="logo">NORD<span class="dot">•</span>TIME</a>
+    <div class="nav-links" id="navLinks">
+      <a href="index.html">Знакомство</a>
+      <a href="sotrudnikam.html">Сотрудникам</a>
+      <a href="catalog.html" class="active">Каталог</a>
+      <a href="cart.html" class="cart-link">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4"><path d="M4 8h16l-1.4 11.2a2 2 0 01-2 1.8H7.4a2 2 0 01-2-1.8L4 8z"/><path d="M8 8V6a4 4 0 018 0v2"/></svg>
+        <span>Корзина</span>
+        <span class="cart-count" data-cart-count>0</span>
+      </a>
+    </div>
+    <button class="nav-toggle" id="navToggle" aria-label="Меню"><span></span><span></span><span></span></button>
+  </div>
+</nav>
+
+<header class="page-header">
+  <div class="container" data-reveal>
+    <span class="section-tag">Ассортимент</span>
+    <h1>Каталог</h1>
+    <p>Одежда, обувь и аксессуары NORD TIME. Товары ниже — заглушки для каркаса сайта, заменим на реальные фото и позиции.</p>
+  </div>
+</header>
+
+<main class="catalog">
+  <div class="container">
+    <div class="filters" data-reveal>
+      <button class="filter-btn" data-filter="all">Все</button>
+      <button class="filter-btn" data-filter="Одежда">Одежда</button>
+      <button class="filter-btn" data-filter="Обувь">Обувь</button>
+      <button class="filter-btn" data-filter="Аксессуары">Аксессуары</button>
+    </div>
+    <div class="product-grid" data-product-grid></div>
+  </div>
+</main>
+
+<footer class="footer">
+  <div class="container">
+    <div class="footer-top">
+      <div class="footer-brand">
+        <a href="index.html" class="logo">NORD<span class="dot">•</span>TIME</a>
+        <p>Премиум одежда, обувь и аксессуары с доставкой по всей России.</p>
+      </div>
+      <div>
+        <h4>Разделы</h4>
+        <ul>
+          <li><a href="index.html">Знакомство</a></li>
+          <li><a href="sotrudnikam.html">Сотрудникам</a></li>
+          <li><a href="catalog.html">Каталог</a></li>
+          <li><a href="cart.html">Корзина</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Категории</h4>
+        <ul>
+          <li><a href="catalog.html?cat=Одежда">Одежда</a></li>
+          <li><a href="catalog.html?cat=Обувь">Обувь</a></li>
+          <li><a href="catalog.html?cat=Аксессуары">Аксессуары</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Контакты</h4>
+        <ul>
+          <li><a href="#" data-telegram-placeholder>Telegram-менеджер</a></li>
+          <li><a href="#" data-telegram-placeholder>Написать в поддержку</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 NORD TIME</span>
+      <span>Сделано в России</span>
+    </div>
+  </div>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
